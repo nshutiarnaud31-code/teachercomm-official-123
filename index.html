@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>teachercomm 3</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeacherComm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="card">
+  <h1>TeacherComm – 7A</h1>
+
+  <input id="email" placeholder="Email (@ntare-louisenlund.org)">
+  <input id="password" type="password" placeholder="Access Code">
+
+  <!-- Student Mentor Selection -->
+  <select id="mentorGroup">
+    <option value="">Select Mentor Group (Students)</option>
+    <option value="alphonse">Mentor Group 1 – Alphonse</option>
+    <option value="caleb">Mentor Group 2 – Caleb</option>
+  </select>
+
+  <div class="btns">
+    <button onclick="login('student')">Login as Student</button>
+    <button class="teacher" onclick="login('teacher')">Login as Teacher</button>
+  </div>
+
+  <p id="loginMsg"></p>
+</div>
+
+<!-- STUDENT DASHBOARD -->
+<div id="studentDashboard" class="hidden">
+<header>
+  <h2>Student Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section>
+  <h3>Teacher Advice</h3>
+  <div id="adviceList"></div>
+</section>
+
+<section>
+  <h3>Notifications</h3>
+  <div id="notificationList"></div>
+</section>
+
+<section>
+  <h3>Deadlines</h3>
+  <div id="deadlineList"></div>
+</section>
+</div>
+
+<!-- TEACHER DASHBOARD -->
+<div id="teacherDashboard" class="hidden">
+<header>
+  <h2>Teacher Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section>
+  <h3>Post Advice</h3>
+  <select id="teacherMentor">
+    <option value="alphonse">Mentor Group 1 – Alphonse</option>
+    <option value="caleb">Mentor Group 2 – Caleb</option>
+  </select>
+  <input id="teacherName" placeholder="Teacher Name">
+  <textarea id="teacherAdvice" placeholder="Write advice"></textarea>
+  <button onclick="addAdvice()">Send Advice</button>
+</section>
+
+<section>
+  <h3>Post Notification</h3>
+  <select id="teacherMentorNotif">
+    <option value="alphonse">Mentor Group 1 – Alphonse</option>
+    <option value="caleb">Mentor Group 2 – Caleb</option>
+  </select>
+  <input id="teacherNotif" placeholder="Notification text">
+  <button onclick="addNotification()">Send Notification</button>
+</section>
+
+<section>
+  <h3>Add Deadline</h3>
+  <select id="teacherMentorDeadline">
+    <option value="alphonse">Mentor Group 1 – Alphonse</option>
+    <option value="caleb">Mentor Group 2 – Caleb</option>
+  </select>
+  <input id="teacherDeadline" placeholder="Deadline text">
+  <button onclick="addDeadline()">Add Deadline</button>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

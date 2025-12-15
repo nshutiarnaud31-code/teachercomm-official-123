@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  margin: 0;
+  padding: 20px;
+}
+
+.card {
+  max-width: 420px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.2);
+  text-align: center;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+textarea { resize: none; }
+
+.btns button {
+  width: 48%;
+  margin: 5px 1%;
+}
+
+button {
+  background: #4facfe;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button.teacher {
+  background: #ff7675;
+}
+
+button:hover { opacity: 0.9; }
+
+header {
+  background: #2d3436;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+section {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+#adviceList div,
+#notificationList div,
+#deadlineList div {
+  background: #f1f2f6;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.hidden { display: none; }
